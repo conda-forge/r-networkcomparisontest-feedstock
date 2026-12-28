@@ -3,7 +3,7 @@
 
 package:
   name: r-networkcomparisontest
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: eb03bb37ad8ee451433fbfd451013ed15688e70e598a1c31efc5ccd775f79052
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
